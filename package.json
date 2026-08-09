@@ -12,7 +12,7 @@
     "seo": "node scripts/generate-seo.mjs",
     "deploy": "yarn build && find dist -name .DS_Store -delete && yarn deploy:dist",
     "deploy:dist": "micazoyolli-gh-pages-deploy",
-    "build:404": "sass --pkg-importer=node src/styles/404.scss public/404.css --no-source-map"
+    "build:404": "cp src/assets/logo.svg public/logo.svg && sass --pkg-importer=node src/styles/404.scss public/404.css --no-source-map"
   },
   "dependencies": {
     "lucide-react": "1.24.0",

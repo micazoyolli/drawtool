@@ -22,7 +22,7 @@
   }
 
   &__logo {
-    border-radius: 1rem;
+    border-radius: 50%;
     display: block;
     height: 4.5rem;
     margin: 0 auto 1.5rem;
@@ -54,17 +54,6 @@
     margin: 0 0 1.5rem;
   }
 
-  &__footer {
-    align-self: end;
-    font-size: 0.875rem;
-    padding-top: 1.5rem;
-
-    a {
-      color: inherit;
-      font-weight: 700;
-    }
-  }
-
   &__link {
     align-items: center;
     background: $color-primary;
@@ -82,5 +71,20 @@
       outline: 3px solid $color-secondary;
       outline-offset: 4px;
     }
+  }
+}
+
+.footer {
+  align-items: center;
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  font-size: 0.75rem;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  width: 100%;
+
+  a {
+    color: inherit;
   }
 }
