@@ -3,6 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=24.18.1 <25"
+  },
   "scripts": {
     "dev": "vite",
     "build": "yarn build:404 && yarn typecheck && yarn seo && vite build",
@@ -25,14 +29,14 @@
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "6.0.3",
-    "eslint": "10.7.0",
+    "eslint": "10.8.1",
     "eslint-plugin-react-hooks": "7.1.1",
     "eslint-plugin-react-refresh": "0.5.3",
     "globals": "17.7.0",
     "sass": "1.101.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.64.0",
-    "vite": "8.1.5",
+    "typescript-eslint": "8.67.0",
+    "vite": "8.2.1",
     "vite-plugin-svgr": "5.2.0"
   }
 }
